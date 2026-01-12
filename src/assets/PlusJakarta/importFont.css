@@ -1,0 +1,8 @@
+@font-face {
+  font-family: PlusJakarta;
+  src: url('./PlusJakartaSans.ttf');
+}
+@font-face {
+  font-family: PlusJakartaItalic;
+  src: url('./PlusJakartaSans-Italic.ttf');
+}

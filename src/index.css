@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+.gradient-text {
+  background: linear-gradient(135deg, #51A4FF 9%, #007AFF 63%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:root {
+  font-family: PlusJakarta;
+
+  --color-accent: #007AFF;
+  --color-accent-hover: rgba(0, 122, 255, 0.6);
+  --color-primary: #0F131A;
+  --color-primary-transparent: rgba(15, 19, 26, 0.4);
+  --color-secondary: #171C23;
+  --color-secondary-transparent: rgba(23, 28, 35, 0.4);
+  --color-font: #F5F5F5;
+  --color-font-transparent: rgba(245, 245, 245, 0.4);
+  --color-border: rgba(245, 245, 245, 0.2);
+
+  --radius-outerradius: 28px;
+  --radius-innerradius: 12px;
+}
+
+@media screen and (min-width: 48rem) {
+  :root {
+    --radius-outerradius: 32px;
+    --radius-innerradius: 12px;
+  }
+}
+
+@theme {
+  --spacing-0: 0;
+
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-primary: var(--color-primary);
+  --color-primary-transparent: var(--color-primary-transparent);
+  --color-secondary: var(--color-secondary);
+  --color-secondary-transparent: var(--color-secondary-transparent);
+  --color-font: var(--color-font);
+  --color-font-transparent: var(--color-font-transparent);
+  --color-border: var(--color-border);
+
+  --radius-outerradius: var(--radius-outerradius);
+  --radius-innerradius: var(--radius-innerradius);
+
+  --animate-float: float 20s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(50px, -50px) scale(1.02); }
+  66% { transform: translate(-50px, 50px) scale(0.98); }
+}
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+html, body {
+  background-color: var(--color-primary);
+  color: var(--color-font);
+  transition: 0.3s;
+  overflow-x: hidden;
+}
